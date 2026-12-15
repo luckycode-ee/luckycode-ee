@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="wallpaperflare.com_wallpaper.jpg" alt="Left 4 Dead inspired survivor banner" width="100%" />
+<img src="l4d.jpg" alt="Left 4 Dead inspired survivor banner" width="100%" />
 
 <br/>
 
