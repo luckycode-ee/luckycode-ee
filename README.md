@@ -1,12 +1,12 @@
 <!--
   luckycode-ee | Left 4 Dead inspired GitHub profile
   Visual identity: black + restrained blood-red artwork, toxic-green terminal UI.
-  Banner image: wallpaperflare.com_wallpaper.webp
+  Banner image: wallpaperflare.com_wallpaper.jpg
 -->
 
 <div align="center">
 
-<img src="wallpaperflare.com_wallpaper.webp" alt="Left 4 Dead — survivors facing the infected" width="100%" />
+<img src="wallpaperflare.com_wallpaper.jpg" alt="Left 4 Dead — survivors facing the infected" width="100%" />
 
 <br/>
 
