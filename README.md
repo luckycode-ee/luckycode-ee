@@ -1,12 +1,12 @@
 <!--
   luckycode-ee | Left 4 Dead inspired profile
   Palette: charcoal black + restrained blood-red accents + toxic green terminal UI.
-  Upload the generated banner to this profile's image folder as: assets/l4d-banner.png
+  Upload the generated banner to this profile's image folder as: wallpaperflare.com_wallpaper.jpg
 -->
 
 <div align="center">
 
-<img src="assets/l4d-banner.png" alt="Left 4 Dead inspired survivor banner" width="100%" />
+<img src="wallpaperflare.com_wallpaper.jpg" alt="Left 4 Dead inspired survivor banner" width="100%" />
 
 <br/>
 
