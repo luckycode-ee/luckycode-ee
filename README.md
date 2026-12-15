@@ -1,20 +1,22 @@
 <!--
-  luckycode-ee | Left 4 Dead inspired profile
-  Palette: charcoal black + restrained blood-red accents + toxic green terminal UI.
-  Upload the generated banner to this profile's image folder as: wallpaperflare.com_wallpaper.jpg
+  luckycode-ee | Left 4 Dead inspired GitHub profile
+  Visual identity: black + restrained blood-red artwork, toxic-green terminal UI.
+  Banner image: wallpaperflare.com_wallpaper.jpg
 -->
 
 <div align="center">
 
-<img src="wallpaperflare.com_wallpaper.jpg" alt="Left 4 Dead inspired survivor banner" width="100%" />
+<img src="wallpaperflare.com_wallpaper.jpg" alt="Left 4 Dead — survivors facing the infected" width="100%" />
 
 <br/>
 
 # <span style="color:#65C94A">luckycode-ee</span>
 
-### `SURVIVOR // DATA ANALYTICS // DIGITAL EXPLORER`
+### `SURVIVOR // DATA ANALYST IN PROGRESS`
 
-`[ SIGNAL ACTIVE ]` &nbsp; ` [ SAFE ROOM: GITHUB ]`
+`[ SIGNAL ACTIVE ]` &nbsp; `[ SAFE ROOM: GITHUB ]`
+
+*Exploring data. Learning continuously. Staying curious.*
 
 </div>
 
@@ -23,12 +25,10 @@
 ## `> ABOUT ME`
 
 **EN**  
-Aspiring data analyst exploring data, technology, and visual storytelling.  
-Interested in turning raw information into clear insights and useful visualizations.
+Information Systems and Technologies student focused on data analytics and visualization. I work with datasets, explore patterns, and turn information into clear dashboards and insights.
 
 **RU**  
-Начинающий аналитик данных. Изучаю технологии, аналитику и визуальное искусство.  
-Интересуюсь тем, как превращать данные в понятные выводы и наглядные визуализации.
+Студент направления «Информационные системы и технологии», развиваюсь в аналитике данных и визуализации. Работаю с наборами данных, изучаю закономерности и представляю результаты в виде понятных дашбордов и выводов.
 
 ---
 
@@ -41,18 +41,27 @@ Interested in turning raw information into clear insights and useful visualizati
   <img src="https://img.shields.io/badge/Tableau-142318?style=for-the-badge&logo=tableau&logoColor=65C94A" />
   <img src="https://img.shields.io/badge/PostgreSQL-142318?style=for-the-badge&logo=postgresql&logoColor=65C94A" />
   <img src="https://img.shields.io/badge/Excel-142318?style=for-the-badge&logo=microsoftexcel&logoColor=65C94A" />
-  <img src="https://img.shields.io/badge/GitHub-142318?style=for-the-badge&logo=github&logoColor=65C94A" />
+  <img src="https://img.shields.io/badge/Git-142318?style=for-the-badge&logo=git&logoColor=65C94A" />
   <img src="https://img.shields.io/badge/VS_Code-142318?style=for-the-badge&logo=visualstudiocode&logoColor=65C94A" />
 </p>
 
 ---
 
-## `> INTERESTS`
+## `> CURRENT INTERESTS`
 
 - Data Analytics & Data Visualization
-- Python and SQL
-- Color Grading & Visual Design
-- Technology and digital aesthetics
+- Python: pandas, NumPy, data cleaning and transformation
+- SQL: PostgreSQL, JOINs, aggregations and queries
+- BI dashboards with Power BI and Tableau
+- Color Grading & Digital Visual Design
+
+---
+
+## `> STATUS`
+
+`ROLE:` Student / Aspiring Data Analyst  
+`LEARNING:` Data Analytics, Python, SQL & BI  
+`LANGUAGE:` English — A2
 
 ---
 
